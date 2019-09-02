@@ -8,6 +8,15 @@ Placing an adapter next to a Thaumcraft block that can contain aspects will add 
 * `getAspectNames()` Return an array of names of aspects in a block
 * `getAspectCount(aspect)` Returns the number of a specified aspect in the block
 
+## Machines
+
+Placing an adapter next to Thaumcraft machines with supported functions will add a component to the computer's component list for the machine.
+
+1 Dioptra
+* `getFlux()` Returns the flux value of the current chunk
+* `getVis()` Returns the vis value of the current chunk
+
+
 ## Items
 
 OpenComputers Inventory Controller Upgrades allow adapters to read the contents of adjacent inventories.  
